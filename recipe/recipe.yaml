@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.4.2"
+  version: "1.0.0"
 
 package:
   name: compas-brep
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/compas-brep/compas_brep-${{ version }}.tar.gz
-  sha256: af0329c2d2be6c7056dbac8bbe7d0921a269902dad3860407546c773e52b072e
+  sha256: 17b0187c63b49515b40577af6533facf58e1e0ff5206699843a611361911503d
 
 build:
   noarch: python
